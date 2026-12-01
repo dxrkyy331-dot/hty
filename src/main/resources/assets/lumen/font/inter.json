@@ -1,0 +1,19 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "lumen:inter_regular.ttf",
+      "size": 10.75,
+      "oversample": 6.0,
+      "shift": [
+        0.0,
+        -0.25
+      ],
+      "skip": []
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:default"
+    }
+  ]
+}
